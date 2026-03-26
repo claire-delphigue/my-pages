@@ -1,0 +1,119 @@
+/* --- RESET & FONTS --- */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #ffffff;
+  color: #000;
+}
+
+h1 {
+  font-family: 'Syne', sans-serif;
+  font-size: 120px;
+  line-height: 0.8;
+  margin: 0;
+  letter-spacing: -5px;
+  text-transform: uppercase;
+}
+
+/* --- BANNER --- */
+.banner {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: #f5f5f5;
+  border-bottom: 1px solid #000;
+}
+
+.banner p {
+  font-weight: 400;
+  letter-spacing: 10px;
+  margin: 20px 0;
+}
+
+.btn-brutalist {
+  display: inline-block;
+  padding: 20px 40px;
+  background: #000;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  border: 1px solid #000;
+}
+
+.btn-brutalist:hover {
+  background: transparent;
+  color: #000;
+  transform: skewX(-10deg);
+}
+
+/* --- GRID SYSTEM --- */
+.container {
+  max-width: 1000px;
+  margin: 100px auto;
+  padding: 0 20px;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.card-art {
+  flex: 1 1 calc(33.333% - 40px);
+  min-width: 280px;
+}
+
+.card-image {
+  overflow: hidden;
+  background: #000;
+  height: 450px; /* Un peu plus grand pour mettre en valeur la sculpture */
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+  filter: grayscale(100%);
+}
+
+.card-art:hover .card-image img {
+  transform: scale(1.05);
+  filter: grayscale(0%);
+}
+
+/* Décalage créatif pour la sculpture du milieu */
+.excentric {
+  margin-top: 80px;
+}
+
+.card-meta {
+  margin-top: 20px;
+  border-left: 3px solid #000;
+  padding-left: 15px;
+}
+
+.card-meta h3 {
+  font-family: 'Syne', sans-serif;
+  font-size: 18px;
+  margin: 0;
+}
+
+/* --- FOOTER --- */
+.footer {
+  padding: 80px 0;
+  border-top: 1px solid #000;
+  text-align: center;
+}
+
+.footer-links a {
+  font-size: 24px;
+  color: #000;
+  margin: 0 20px;
+}
